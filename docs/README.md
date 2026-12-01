@@ -1,37 +1,47 @@
 # [`dsitR`](https://github.com/cwendorf/dsitR/)
 
-## Introduction
+## Dynamic Social Impact Simulator
+
+[![Minimal R Version](https://img.shields.io/badge/R%3E%3D-3.6.2-blue?style=for-the-badge)](https://cran.r-project.org/)
+[![GitHub Release](https://img.shields.io/github/v/release/cwendorf/dsitR?style=for-the-badge)](https://github.com/cwendorf/dsitR/releases/latest)
+[![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://www.repostatus.org/#active)
 
 Dynamic Social Impact Theory (DSIT) describes how people influence and are influenced by their social surroundings over time. `dsitR` simulates this process with agents holding multidimensional opinions and interacting through customizable neighborhoods.
 
 - [Overview](#overview)
-- [Illustration](#illustration)
-- [Resources](#resources)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Citation](#citation)
 
 ---
 
 ### Overview
 
-Unlike the original Social Impact Theory, which focused on one-way influence, DSIT emphasizes that influence is reciprocal: people both affect and are affected by those around them. Repeated interactions can produce four main patterns:
+`dsitR` is an R package for simulating Dynamic Social Impact Theory (DSIT). It models agents with multi-dimensional opinions who influence each other through customizable neighborhoods. The package includes modular tools for simulation, metrics, and visualization of cultural dynamics over time.
 
-- Consolidation: Opinions or behaviors become stronger and more uniform within a group.
-- Clustering: People with similar views or behaviors group together.
-- Correlation: Different opinions or traits start to link together (e.g., certain beliefs becoming associated).
-- Continuing Diversity: Despite pressure to conform, some differences remain.
+### Installation
 
-### Illustration
+This package is not currently available on CRAN. It can be installed directly from GitHub:
 
-Imagine a university dorm at the start of the school year. At first, students come in with all kinds of different music tastes. Some like pop, others rap, some rock, and a few classical.
+``` r
+if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
+remotes::install_github("cwendorf/dsitrR")
+library(dsitR)
+```
 
-- Consolidation: As students hang out, they talk about music, play songs in common spaces, and share playlists. Over time, more and more of them start listening to the same popular artists. Opinions and tastes become stronger and more uniform within the dorm.
+If you prefer not to install the package, you can load the current functions directly:
 
-- Clustering: Within the dorm, smaller groups start forming. The students who like indie bands often hang out together, while the rap fans gather in another group. People with similar tastes “cluster” around each other, reinforcing those preferences.
+``` r
+source("https://raw.githubusercontent.com/cwendorf/dsitR/main/source-dsitR.R")
+```
 
-- Correlation: These clusters don’t just share music preferences, they start sharing other traits too. For example, the indie music group also becomes known for thrift-store fashion and activism, while the rap group is associated with basketball games and streetwear. Different opinions and behaviors become linked together.
+### Usage
 
-- Continuing Diversity: Even though most of the dorm is into the same few big artists, and clusters form with their own distinct styles, a handful of students still hold onto their original tastes—like the one who keeps practicing violin or the few who stay loyal to heavy metal. These minority preferences survive despite the pressure to conform.
+This package includes the following documentation:
 
-### Resources
+- [Reference](./docs/reference/README.md): Documentation for all exported functions, including usauge, arguments, and return values.
+- [Articles](./docs/articles/README.md): The theoretical background for simulating influence networks, along with simple and advanced examples.
 
-- [Reference](./reference/README.md): Documentation for all exported functions, including usauge, arguments, and return values.
-- [Articles](./articles/README.md): The theoretical background for simulating influence networks, along with simple and advanced examples.
+### Citation
+
+Wendorf, C. A. (2025). *dsitR: Dynamic social impact simulator* [R Package]. [https://github.com/cwendorf/dsitR](https://github.com/cwendorf/dsitR)
