@@ -2,10 +2,6 @@
 
 ## Dynamic Social Impact Simulator
 
-[![Minimal R Version](https://img.shields.io/badge/R%3E%3D-3.6.2-blue?style=for-the-badge)](https://cran.r-project.org/)
-[![GitHub Release](https://img.shields.io/github/v/release/cwendorf/dsitR?style=for-the-badge)](https://github.com/cwendorf/dsitR/releases/latest)
-[![Project Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://www.repostatus.org/#active)
-
 Dynamic Social Impact Theory (DSIT) describes how people influence and are influenced by their social surroundings over time. `dsitR` simulates this process with agents holding multidimensional opinions and interacting through customizable neighborhoods.
 
 - [Overview](#overview)
@@ -39,8 +35,8 @@ source("https://raw.githubusercontent.com/cwendorf/dsitR/main/source-dsitR.R")
 
 This package includes the following documentation:
 
-- [Reference](./docs/reference/README.md): Documentation for all exported functions, including usauge, arguments, and return values.
-- [Articles](./docs/articles/README.md): The theoretical background for simulating influence networks, along with simple and advanced examples.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usauge, arguments, and return values.
+- [Articles](./articles/README.md): The theoretical background for simulating influence networks, along with simple and advanced examples.
 
 ### Citation
 
