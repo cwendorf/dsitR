@@ -1,15 +1,14 @@
 # [`dsitR`](https://github.com/cwendorf/dsitR/)
 
-## Background
+## Simulation
 
-Simulation is often used to study Dynamic Social Impact because it allows researchers to model how opinions spread and stabilize in groups. 
+Simulation is often used to study Dynamic Social Impact because it allows researchers to model how opinions spread and stabilize in groups.
 
-- [Simulations](#simulations)
-- [Details](#details)
+- [Process](#process)
 
 ---
 
-### Simulations
+### Process
 
 Here’s how a simulation typically works:
 
@@ -31,10 +30,3 @@ Here’s how a simulation typically works:
     - Over time, the simulation shows the four DSIT dynamics in each opinion (or even on average).
     - Metrics and graphs can be used to quantity and visualize the outcomes.
     - Often, graphs of changes in metrics over time are most useful.
-
-### Details
-
-- [Networks](./Networks.md): How agents and neighborhoods are defined, including opinion and strength parameters and the range of available neighborhood structures.
-- [Visualization](./Visualization.md): The types of plots available: individual agent views, full-grid snapshots, force-directed networks, trend plots, and animations.
-- [Metrics](./Metrics.md): How each DSIT metric (clustering, consolidation, correlation, diversity) is computed and interpreted.
-- [Analyses](./Analyses.md): How to apply Principal Components Analysis and clustering to simulation output to uncover latent opinion structures.

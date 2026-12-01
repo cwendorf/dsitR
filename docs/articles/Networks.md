@@ -33,7 +33,7 @@ Example:
 
 ### Neighborhoods
 
-Neighborhoods define who interacts with (and thus possibly influences) each other. Some common models are available by default in `dsitR`. Together, these neighborhoods give the building blocks to simulate cultural dyanmics. 
+Neighborhoods define who interacts with (and thus possibly influences) each other. Some common models are available by default in `dsitR`. Together, these neighborhoods give the building blocks to simulate cultural dyanmics.
 
 Moore neighborhood (8 neighbors):
 

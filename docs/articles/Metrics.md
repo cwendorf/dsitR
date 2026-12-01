@@ -13,8 +13,9 @@ Interpreting DSIT metrics properly is crucial, because each one is trying to cap
 
 ### Clustering
 
-Definition: 
-- Measures how spatially clustered similar opinions are on the grid. 
+Definition:
+
+- Measures how spatially clustered similar opinions are on the grid.
 - For each agent, compare opinion differences to neighbors, then average across the grid.
 - Range: 0 to 1
 
@@ -35,7 +36,7 @@ Relevance:
 
 ### Correlation
 
-Definition: 
+Definition:
 
 - Correlation between different opinion dimensions across all agents (e.g., opinion1 vs. opinion2).
 - Measures whether opinions tend to increase/decrease together globally.
@@ -47,20 +48,20 @@ Interpretation:
 - When > 0 → consolidation (dimensions align; if I know your stance on A, I can predict B).
 - When < 0 → cross-cutting (polarization along one dimension tends to oppose the other).
 
-Example: 
+Example:
 
 - High correlation indicates opinions are moving in sync across the population.
-- If opinion1 = opinion2 for all agents, correlation = 1. 
+- If opinion1 = opinion2 for all agents, correlation = 1.
 - If opinion1 = -opinion2, correlation = -1.
 
-Relevance: 
+Relevance:
 
 - Over time, DSIT predicts increasing correlations between different issues.
 - Thus, ideological “bundles” form.
 
 ### Consolidation
 
-Definition: 
+Definition:
 
 - Measures how similar each agent is to its local neighbors (within a radius).
 - For each opinion, compute the similarity of an agent’s opinion to its neighbors, average across all agents.
@@ -76,16 +77,16 @@ Example:
 - High consolidation means opinions are locally aligned; multiple clusters can exist but within each cluster, opinions are similar.
 - A 10x10 grid with three clusters of like-minded agents: each cluster has high local consolidation (~0.9), but globally there are differences among clusters.
 
-Relevance: 
+Relevance:
 
 - Consolidation tends to increase over time, meaning that a dominant position forms.
 - Groups of people form in a local areas.
 
 ### Diversity
 
-Definition: 
+Definition:
 
-- Variance of each opinion across all agents. 
+- Variance of each opinion across all agents.
 - High variance means opinions are spread out.
 - Range: 0 to ∞ (depends on opinion scale)
 

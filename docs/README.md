@@ -33,6 +33,5 @@ Imagine a university dorm at the start of the school year. At first, students co
 
 ### Resources
 
-- [Background](./background/README.md): How simulations are used to study Dynamic Social Impact.
-- [Reference](./man/README.md): Documentation for all exported functions, including usage, arguments, and return values.
-- [Articles](./vignettes/README.md): Step-by-step walkthough examples used to demonstrate `dsitR`.
+- [Reference](./reference/README.md): Documentation for all exported functions, including usauge, arguments, and return values.
+- [Articles](./articles/README.md): The theoretical background for simulating influence networks, along with simple and advanced examples.
