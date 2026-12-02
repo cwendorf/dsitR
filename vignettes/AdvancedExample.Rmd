@@ -52,7 +52,7 @@ head(result)
 
 Visualize the a step using a force-directed graph.
 
-```{r, advanced-network}
+```{r, advanced-network, fig.alt="Visualize the Simulation"}
 # Visualize just the initial step
 frame1 <- subset(result, time==1)
 plot_network(frame1,
@@ -90,7 +90,7 @@ scores <- pca$x
 
 Determine the number of likely clusters in the data.
 
-```{r, advanced-pca}
+```{r, advanced-pca, fig.alt="Assess the Simulation"}
 # k-means clustering in component space
 summary(pca)
 pca$rotation
@@ -107,7 +107,7 @@ clusters <- kmeans(scores[,1:2], centers = k)$cluster
 
 Assess the difference in component scores by cluster.
 
-```{r, advanced-clusters}
+```{r, advanced-clusters, fig.alt="Assess the Simulation"}
 # Boxplots of components per cluster
 boxplot(scores[,1] ~ clusters,
         xlab = "Cluster", ylab = "PC1",

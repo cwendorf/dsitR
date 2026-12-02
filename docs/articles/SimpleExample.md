@@ -72,7 +72,7 @@ plot_step(
 )
 ```
 
-![](figures/simple-network-1.png)<!-- -->
+![Visualize the Simulation](figures/simple-network-1.png)<!-- -->
 
 ``` r
 # Plot Opinion 1 at the final step without edges
@@ -84,7 +84,7 @@ plot_step(
 )
 ```
 
-![](figures/simple-network-2.png)<!-- -->
+![Visualize the Simulation](figures/simple-network-2.png)<!-- -->
 
 Plot individuals at specific steps to highlight who they are influencing
 (and are influenced by).
@@ -95,7 +95,7 @@ frame <- subset(result, time == 1)
 plot_individual(frame, neighborhood, id=42, opinion="opinion1")
 ```
 
-![](figures/simple-individual-1.png)<!-- -->
+![Visualize the Simulation](figures/simple-individual-1.png)<!-- -->
 
 ``` r
 # Look at agent 42’s neighborhood at final step
@@ -103,7 +103,7 @@ frame <- subset(result, time == 50)
 plot_individual(frame, neighborhood, coords=c(2,6), opinion="opinion1")
 ```
 
-![](figures/simple-individual-2.png)<!-- -->
+![Visualize the Simulation](figures/simple-individual-2.png)<!-- -->
 
 Visualize the entire Simulation to unveil changes and patterns (with or
 without connections).
@@ -194,16 +194,16 @@ names(trends)
 plot_trend(trends, metric="correlation", opinion="opinion1_opinion2")
 ```
 
-![](figures/simple-metrics-1.png)<!-- -->
+![Assess the Simulation](figures/simple-metrics-1.png)<!-- -->
 
 ``` r
 plot_trend(trends, metric="consolidation", opinion="opinion1")
 ```
 
-![](figures/simple-metrics-2.png)<!-- -->
+![Assess the Simulation](figures/simple-metrics-2.png)<!-- -->
 
 ``` r
 plot_trend(trends, metric="diversity", opinion="opinion2")
 ```
 
-![](figures/simple-metrics-3.png)<!-- -->
+![Assess the Simulation](figures/simple-metrics-3.png)<!-- -->

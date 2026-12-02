@@ -71,7 +71,7 @@ plot_network(frame1,
 )
 ```
 
-![](figures/advanced-network-1.png)<!-- -->
+![Visualize the Simulation](figures/advanced-network-1.png)<!-- -->
 
 Visualize the entire simulation to unveil changes and patterns.
 
@@ -140,7 +140,7 @@ plot(var_explained, type="b", pch=19,
      main="Scree Plot")
 ```
 
-![](figures/advanced-pca-1.png)<!-- -->
+![Assess the Simulation](figures/advanced-pca-1.png)<!-- -->
 
 ``` r
 # Choose number of clusters for later analyses
@@ -158,7 +158,7 @@ boxplot(scores[,1] ~ clusters,
         col = rainbow(k))
 ```
 
-![](figures/advanced-clusters-1.png)<!-- -->
+![Assess the Simulation](figures/advanced-clusters-1.png)<!-- -->
 
 ``` r
 boxplot(scores[,2] ~ clusters,
@@ -167,7 +167,7 @@ boxplot(scores[,2] ~ clusters,
         col = rainbow(k))
 ```
 
-![](figures/advanced-clusters-2.png)<!-- -->
+![Assess the Simulation](figures/advanced-clusters-2.png)<!-- -->
 
 ``` r
 # Scatterplot in PC1-PC2 space, colored by clusters
@@ -179,4 +179,4 @@ plot(scores[,1], scores[,2],
 legend("topright", legend = paste("Cluster", 1:k), col=1:k, pch=19)
 ```
 
-![](figures/advanced-clusters-3.png)<!-- -->
+![Assess the Simulation](figures/advanced-clusters-3.png)<!-- -->
