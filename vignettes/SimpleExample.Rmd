@@ -64,7 +64,7 @@ head(result)
 
 Plot the neighborhood at specific steps (either with or without the connections among agents).
 
-```{r, simple-network, fig.alt="Visualize the Simulation"}
+```{r, simple-network}
 # Plot Opinion 1 at the first step with edges
 plot_step(
   subset(result, time == 1),
@@ -84,7 +84,7 @@ plot_step(
 
 Plot individuals at specific steps to highlight who they are influencing (and are influenced by).
 
-```{r, simple-individual, fig.alt="Visualize the Simulation"}
+```{r, simple-individual}
 # Look at agent 42’s neighborhood at first step
 frame <- subset(result, time == 1)
 plot_individual(frame, neighborhood, id=42, opinion="opinion1")
@@ -130,7 +130,7 @@ compute_metrics(frame)
 
 Calculate and plot trends in the metrics.
 
-```{r simple-metrics, fig.alt="Assess the Simulation"}
+```{r simple-metrics}
 # Calculate the trends in the metrics
 trends <- compute_trends(result)
 names(trends)
