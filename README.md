@@ -10,6 +10,8 @@
 
 `dsitR` is an R package for simulating Dynamic Social Impact Theory (DSIT). It models agents with multi-dimensional opinions who influence each other through customizable neighborhoods. The package includes modular tools for simulation, metrics, and visualization of cultural dynamics over time.
 
+![Advanced Network](./docs/articles/figures/advanced-network-1.png)
+
 ### Installation
 
 This package is not currently available on CRAN. It can be installed directly from GitHub:
